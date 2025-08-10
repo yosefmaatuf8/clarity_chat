@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environments (just in case)
+.env/
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# macOS & Linux
+.DS_Store
+*.swp
+
+# Log files
+*.log
+
+# Uv specific
+.uv/
+.uv-cache/
+uv.toml.lock
+
+# Testing
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# IDEs
+.idea/
+*.iml
+
+# Build
+dist/
+build/
+*.egg-info/
